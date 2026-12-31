@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 
 export const SOCIALS = {
-  github: 'https://github.com/sanju-max5767',
+  github: 'https://github.com/Sanjana2094',
   linkedin: 'https://www.linkedin.com/in/sanjana-mengaji-2398ab362',
   email: 'sanjanapmengaji@gmail.com',
   mailto: 'mailto:sanjanapmengaji@gmail.com',

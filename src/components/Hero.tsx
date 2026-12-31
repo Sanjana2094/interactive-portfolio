@@ -4,7 +4,7 @@ import { ContactShadows, OrbitControls } from '@react-three/drei';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import DevScene from '@/components/three/DevScene';
-import ChibiCharacter from '@/components/ChibiCharacter';
+import CharacterPortrait from '@/components/CharacterPortrait';
 
 function LazyDevScene() {
   return (
@@ -161,10 +161,10 @@ export default function Hero() {
             className="pointer-events-none absolute left-1/2 top-[16%] -translate-x-1/2 sm:top-[15%]"
           >
             <div className="pointer-events-auto">
-              <ChibiCharacter
+              <CharacterPortrait
                 className="w-36 sm:w-44 lg:w-52"
-                waving={waving}
-                onToggleWave={() => setWaving((w) => !w)}
+                onClick={() => setWaving((w) => !w)}
+                title={waving ? 'she says hi!' : 'click me!'}
               />
             </div>
           </motion.div>

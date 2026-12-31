@@ -44,7 +44,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-2.5">
           <a
-            href={SOCIALS.github}
+            href="https://github.com"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"

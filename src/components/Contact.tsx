@@ -35,7 +35,7 @@ export default function Contact() {
     'w-full rounded-xl border border-violet-400/20 bg-night-800/70 px-4 py-3 text-sm text-white placeholder:text-slate-500 outline-none transition-all duration-200 focus:border-violet-400/70 focus:ring-2 focus:ring-violet-500/25';
 
   const links = [
-    { icon: Github, label: 'GitHub', value: 'sanju-max5767', href: SOCIALS.github },
+    { icon: Github, label: 'GitHub', value: 'Sanjana2094', href: SOCIALS.github },
     { icon: Linkedin, label: 'LinkedIn', value: 'Sanjana Mengaji', href: SOCIALS.linkedin },
     { icon: Mail, label: 'Email', value: SOCIALS.email, href: SOCIALS.mailto },
   ];

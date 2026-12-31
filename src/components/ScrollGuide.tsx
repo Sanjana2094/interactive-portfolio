@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import ChibiCharacter from '@/components/ChibiCharacter';
+import CharacterPortrait from '@/components/CharacterPortrait';
 
 export default function ScrollGuide() {
   const [visible, setVisible] = useState(false);
-  const [waving, setWaving] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setVisible(window.scrollY > 600);
@@ -21,18 +20,12 @@ export default function ScrollGuide() {
           exit={{ opacity: 0, y: 60, scale: 0.6 }}
           whileHover={{ scale: 1.12 }}
           whileTap={{ scale: 0.94 }}
-          onMouseEnter={() => setWaving(true)}
-          onMouseLeave={() => setWaving(false)}
-          onClick={() => {
-            setWaving(true);
-            document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' });
-            window.setTimeout(() => setWaving(false), 1800);
-          }}
+          onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
           aria-label="Jump to contact section"
           className="fixed bottom-5 right-5 z-40 hidden sm:block"
-          title="Sanjana is waving — say hi back!"
+          title="Say hi back — jump to contact"
         >
-          <ChibiCharacter className="w-20" waving={waving} />
+          <CharacterPortrait className="w-20" />
         </motion.button>
       )}
     </AnimatePresence>
